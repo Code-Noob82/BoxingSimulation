@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		CE75F1B62C8B122D001AD0A3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F1B52C8B122D001AD0A3 /* main.swift */; };
+		DDB9806E2D0708FA00934885 /* Boxer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB9806D2D0708FA00934885 /* Boxer.swift */; };
+		DDB980702D0717D900934885 /* BoxRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB9806F2D0717D900934885 /* BoxRing.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +27,8 @@
 /* Begin PBXFileReference section */
 		CE75F1B22C8B122D001AD0A3 /* Box Simulation */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Box Simulation"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F1B52C8B122D001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		DDB9806D2D0708FA00934885 /* Boxer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Boxer.swift; sourceTree = "<group>"; };
+		DDB9806F2D0717D900934885 /* BoxRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoxRing.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +62,8 @@
 			isa = PBXGroup;
 			children = (
 				CE75F1B52C8B122D001AD0A3 /* main.swift */,
+				DDB9806D2D0708FA00934885 /* Boxer.swift */,
+				DDB9806F2D0717D900934885 /* BoxRing.swift */,
 			);
 			path = "Box Simulation";
 			sourceTree = "<group>";
@@ -90,7 +96,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 1610;
 				TargetAttributes = {
 					CE75F1B12C8B122D001AD0A3 = {
 						CreatedOnToolsVersion = 15.4;
@@ -120,7 +126,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DDB9806E2D0708FA00934885 /* Boxer.swift in Sources */,
 				CE75F1B62C8B122D001AD0A3 /* main.swift in Sources */,
+				DDB980702D0717D900934885 /* BoxRing.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -161,6 +169,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -224,6 +233,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -249,6 +259,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -258,6 +269,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
