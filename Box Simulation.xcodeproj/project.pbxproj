@@ -10,6 +10,7 @@
 		CE75F1B62C8B122D001AD0A3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F1B52C8B122D001AD0A3 /* main.swift */; };
 		DDB9806E2D0708FA00934885 /* Boxer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB9806D2D0708FA00934885 /* Boxer.swift */; };
 		DDB980702D0717D900934885 /* BoxRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB9806F2D0717D900934885 /* BoxRing.swift */; };
+		DDFD84202D09DCBE0004E876 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDFD841F2D09DCBE0004E876 /* Enums.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -29,6 +30,7 @@
 		CE75F1B52C8B122D001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		DDB9806D2D0708FA00934885 /* Boxer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Boxer.swift; sourceTree = "<group>"; };
 		DDB9806F2D0717D900934885 /* BoxRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoxRing.swift; sourceTree = "<group>"; };
+		DDFD841F2D09DCBE0004E876 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -64,6 +66,7 @@
 				CE75F1B52C8B122D001AD0A3 /* main.swift */,
 				DDB9806D2D0708FA00934885 /* Boxer.swift */,
 				DDB9806F2D0717D900934885 /* BoxRing.swift */,
+				DDFD841F2D09DCBE0004E876 /* Enums.swift */,
 			);
 			path = "Box Simulation";
 			sourceTree = "<group>";
@@ -128,6 +131,7 @@
 			files = (
 				DDB9806E2D0708FA00934885 /* Boxer.swift in Sources */,
 				CE75F1B62C8B122D001AD0A3 /* main.swift in Sources */,
+				DDFD84202D09DCBE0004E876 /* Enums.swift in Sources */,
 				DDB980702D0717D900934885 /* BoxRing.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

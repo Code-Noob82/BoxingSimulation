@@ -44,16 +44,46 @@ let madisonSquareGarden: BoxingRing = BoxingRing(
     name: "Madison Square Garden",
     land: "USA",
     anzahlZuschauer: 19500,
-    outdoor: false
+    location: .gym,
+    boxer1: muhammedAli,
+    boxer2: mikeTyson,
+    wetter: .sonnig
 )
 let arenaParisNord: BoxingRing = BoxingRing(
     name: "Arena Paris Nord, Stade Roland Garros",
     land: "Paris",
     anzahlZuschauer: 15000,
-    outdoor: true
+    location: .außen,
+    boxer1: muhammedAli,
+    boxer2: mikeTyson,
+    wetter: .bedeckt
 )
+
+print ("Guten Tag zum heutigen Kampf in der Arena \(madisonSquareGarden.name), wo \(mikeTyson.vorname) \(mikeTyson.nachname) und \(muhammedAli.vorname) \(muhammedAli.nachname) gegeneinander antreten werden!")
 
 print("-----------------Aufgabe 1.4-----------------------")
 
-print ("Guten Tag zum heutigen Kampf in der Arena \(madisonSquareGarden.name), wo \(mikeTyson.vorname) \(mikeTyson.nachname) und \(muhammedAli.vorname) \(muhammedAli.nachname) gegeneinander antreten werden!")
+
 bestimmeFavoriten(boxer1: muhammedAli, boxer2: mikeTyson)
+
+print ("--------------Aufgabe 2.1--------------")
+
+muhammedAli.description()
+mikeTyson.description()
+muhammedAli.geburtstag()
+muhammedAli.description()
+muhammedAli.kapfkraft()
+muhammedAli.regeneration()
+muhammedAli.description()
+mikeTyson.geburtstag()
+mikeTyson.description()
+mikeTyson.kapfkraft()
+mikeTyson.regeneration()
+mikeTyson.description()
+print (arenaParisNord.boxer1.vorname)
+print (neuerBoxer(boxingring: arenaParisNord, neuerBoxer: mikeTyson))
+arenaParisNord.druckeRunden()
+madisonSquareGarden.druckeRunden()
+arenaParisNord.druckeWetter()
+madisonSquareGarden.druckeWetter()
+print (arenaParisNord.location.rawValue)
