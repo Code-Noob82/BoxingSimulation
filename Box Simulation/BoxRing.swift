@@ -21,7 +21,7 @@ struct BoxingRing {
         self.land = land
         self.anzahlZuschauer = anzahlZuschauer
         self.location = location
-        self.rundenZahl = Int.random(in: 1...4)
+        self.rundenZahl = Int.random(in: 1...10)
         self.wetter = wetter
         self.boxer1 = boxer1
         self.boxer2 = boxer2
@@ -65,11 +65,11 @@ struct BoxingRing {
             if Bool.random(){
                 print ("\(boxer1.vorname) greift \(boxer2.vorname) an")
                 boxer2.lebenspunkte -= boxer1.kampfstaerke
-                boxer1.ausdauer -= 10
+                boxer1.ausdauer -= Double(Int.random(in: 1...10))
             }else{
                 print ("\(boxer2.vorname) greift \(boxer1.vorname) an")
                 boxer1.lebenspunkte -= boxer2.kampfstaerke
-                boxer2.ausdauer -= 10
+                boxer2.ausdauer -= Double(Int.random(in: 1...10))
             }
             if boxer1.lebenspunkte <= 0{
                 print ("\(boxer1.vorname) geht KO. \(boxer2.vorname) gewinnt den Kampf!")
@@ -96,6 +96,5 @@ func neuerBoxer (boxingring: BoxingRing, neuerBoxer: Boxer)-> BoxingRing{
     copyboxingring.boxer1 = neuerBoxer
     return copyboxingring
 }
-//Aufgabe 4.3
 
 

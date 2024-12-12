@@ -106,4 +106,5 @@ var LoganPaul: Boxer = Boxer(
     trefferquote: 80
 )
 print ("Aktuelle Anzahl Boxer \(Boxer.count)")
+print ("--------Aufgabe 4.3---------------")
 madisonSquareGarden.fight()
