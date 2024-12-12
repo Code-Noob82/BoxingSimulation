@@ -20,6 +20,7 @@ var muhammedAli: Boxer = Boxer(
     nachname: "Ali",
     alter: 30,
     nationalitaet: "Türkei",
+    weakness: .balance,
     lebenspunkte: 9000,
     kampfstaerke: 100,
     ausdauer: 90,
@@ -30,17 +31,19 @@ var mikeTyson: Boxer = Boxer(
     nachname: "Tyson",
     alter: 29,
     nationalitaet: "USA",
+    weakness: .deckung,
     lebenspunkte: 8000,
     kampfstaerke: 90,
     ausdauer: 90,
     trefferquote: 80
 )
 
+
 print("-----------------Aufgabe 1.3-----------------------")
 
 //"Als Anwender möchte ich, dass zwei Boxer und zwei Boxringe – einer für den Außenbereich undeiner für den Innenbereich – erstellt werden, sodass die Boxer in beiden Umgebungen gegeneinander antreten können."
 
-let madisonSquareGarden: BoxingRing = BoxingRing(
+var madisonSquareGarden: BoxingRing = BoxingRing(
     name: "Madison Square Garden",
     land: "USA",
     anzahlZuschauer: 19500,
@@ -49,7 +52,7 @@ let madisonSquareGarden: BoxingRing = BoxingRing(
     boxer2: mikeTyson,
     wetter: .sonnig
 )
-let arenaParisNord: BoxingRing = BoxingRing(
+var arenaParisNord: BoxingRing = BoxingRing(
     name: "Arena Paris Nord, Stade Roland Garros",
     land: "Paris",
     anzahlZuschauer: 15000,
@@ -87,3 +90,20 @@ madisonSquareGarden.druckeRunden()
 arenaParisNord.druckeWetter()
 madisonSquareGarden.druckeWetter()
 print (arenaParisNord.location.rawValue)
+muhammedAli.schwäche()
+print ("------------Aufgabe 4.2-------------------")
+print ("Aktuelle Anzahl Boxer \(Boxer.count)")
+
+var LoganPaul: Boxer = Boxer(
+    vorname: "Logan",
+    nachname: "Paul",
+    alter: 32,
+    nationalitaet: "USA",
+    weakness: .beinarbeit,
+    lebenspunkte: 8000,
+    kampfstaerke: 90,
+    ausdauer: 90,
+    trefferquote: 80
+)
+print ("Aktuelle Anzahl Boxer \(Boxer.count)")
+madisonSquareGarden.fight()

@@ -12,7 +12,7 @@ struct Boxer{
     let nachname: String
     var alter: Int
     let nationalitaet: String
-    var weakness: String
+    private var weakness: Weakness
     var lebenspunkte: Int{
         didSet {
             if lebenspunkte < oldValue {
@@ -32,8 +32,9 @@ struct Boxer{
         }
     }
     var trefferquote: Double
+    static var count: Int = 0
     
-    init(vorname: String, nachname: String, alter: Int, nationalitaet: String, weakness: String, lebenspunkte: Int, kampfstaerke: Int, ausdauer: Double, trefferquote: Double) {
+    init(vorname: String, nachname: String, alter: Int, nationalitaet: String, weakness: Weakness, lebenspunkte: Int, kampfstaerke: Int, ausdauer: Double, trefferquote: Double) {
         self.vorname = vorname
         self.nachname = nachname
         self.alter = alter
@@ -43,6 +44,7 @@ struct Boxer{
         self.kampfstaerke = kampfstaerke
         self.ausdauer = ausdauer
         self.trefferquote = trefferquote
+        Boxer.count += 1
       
     }
     func description() {
@@ -65,6 +67,9 @@ struct Boxer{
     }
     mutating func regeneration(){
         ausdauer += Double(Int.random(in: 1...9))
+    }
+    func schwäche(){
+        print (weakness.rawValue)
     }
 }
 

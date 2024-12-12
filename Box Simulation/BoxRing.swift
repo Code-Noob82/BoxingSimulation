@@ -55,9 +55,47 @@ struct BoxingRing {
         neuerOrt = neuerStandort
         return neuerOrt
     }
+    
+    //Aufgabe 4.3
+    mutating func fight(){
+        print ("Der Kampf beginnt in der \(name) heute zwischen \(boxer1.vorname) und \(boxer2.vorname)")
+        var round = 1
+        while boxer1.lebenspunkte > 0 && boxer2.lebenspunkte > 0 && boxer1.ausdauer > 0 && boxer2.ausdauer > 0 && round <= rundenZahl{
+            print ("Fight in Runde \(round)")
+            if Bool.random(){
+                print ("\(boxer1.vorname) greift \(boxer2.vorname) an")
+                boxer2.lebenspunkte -= boxer1.kampfstaerke
+                boxer1.ausdauer -= 10
+            }else{
+                print ("\(boxer2.vorname) greift \(boxer1.vorname) an")
+                boxer1.lebenspunkte -= boxer2.kampfstaerke
+                boxer2.ausdauer -= 10
+            }
+            if boxer1.lebenspunkte <= 0{
+                print ("\(boxer1.vorname) geht KO. \(boxer2.vorname) gewinnt den Kampf!")
+            }
+            if boxer2.lebenspunkte <= 0{
+                print ("\(boxer2.vorname) geht KO. \(boxer1.vorname) gewinnt den Kampf!")
+            }
+            if boxer1.ausdauer <= 0{
+                print ("\(boxer1.vorname) gibt auf. \(boxer2.vorname) gewinnt den Kampf!")
+            }
+            if boxer2.ausdauer <= 0{
+                print ("\(boxer2.vorname) gibt auf. \(boxer1.vorname) gewinnt den Kampf!")
+            }
+            round += 1
+        }
+        if round >= rundenZahl{
+            print ("Der Kampf geht unentschieden zu Ende!")
+        }
+        print ("Der Kampf ist vorbei - Vielen Dank fürs zuschauen!")
+    }
 }
 func neuerBoxer (boxingring: BoxingRing, neuerBoxer: Boxer)-> BoxingRing{
     var copyboxingring = boxingring
     copyboxingring.boxer1 = neuerBoxer
     return copyboxingring
 }
+//Aufgabe 4.3
+
+
